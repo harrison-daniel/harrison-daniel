@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/images/RVA Skyline Black cropped.jpeg" alt="Richmond skyline" height="200px" />
+<img src="./assets/RVA Skyline Black cropped.jpeg" alt="Richmond skyline" height="200px" />
 
 # Harrison Daniel
 
